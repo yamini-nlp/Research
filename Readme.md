@@ -2,7 +2,7 @@
 
 <p align="center">Intent modeling research, from formal frameworks to working prototypes.</p>
 
-## Preprints
+### Preprints
 
 | Paper | Type | Venue | PDF |
 |---|---|---|---|
