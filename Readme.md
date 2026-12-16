@@ -10,8 +10,6 @@
 | [Sentiment-Aware Reflective Writing Systems](#2-sentiment-aware-reflective-writing-systems) | Decision-theoretic framework | TechRxiv, 2026 | [Read](papers/sentiment-aware-reflective-writing.pdf) |
 | [YouTube Transcripts vs. Comments](#3-youtube-transcripts-vs-comments) | Exploratory system study | SSRN, 2026 | [Read](papers/youtube-transcript-comment-sentiment.pdf) |
 
-These are preprints and have not been peer reviewed.
-
 ---
 
 ### 1. Beyond Surface Affect
